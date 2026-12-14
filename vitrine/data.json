@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:45:00-03:00",
+ "atualizado": "2026-12-14T18:20:00-03:00",
  "disponiveis": [
   {
    "code": "€135K",
@@ -21,17 +21,6 @@
    "usd": false,
    "verif": true,
    "gastos": "R$ 7.700,00",
-   "desde": "2026-12-12"
-  },
-  {
-   "code": "INFRO",
-   "preco": 1800.0,
-   "texto": "💰 Gastos Totais: R$ 4.046,00\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 227,00\n✅ BM Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 3.900,00\nCiclo: R$ 180,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 146,00\nCiclo: R$ 36,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nSem Gasto\nCiclo: R$ 11,00\nLimite da Extensão: R$ 1.400,00\n[Já criada - altera moeda]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020 e verificada\n• 3 CAs com ciclos de cobrança\n• 1 CA criada sem gastos\n• 1 CA disponível para criação\n• Possui 1 CA bloqueada",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 4.046,00",
    "desde": "2026-12-12"
   },
   {
@@ -68,18 +57,6 @@
    "desde": "2026-12-11"
   },
   {
-   "code": "36KRAFAE",
-   "preco": 1500.0,
-   "texto": "💰 Gastos Totais: R$ 36.028,26\n🧧 Ano de criação: 2018\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo Total: R$ 3.150,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 35.010,23\nCiclo: R$ 3.000,00\nLimite da Extensão: R$ 6.617,12\nLimite Diário Meta: R$ 6.617,12\nDívida: R$ 3.003,25\n\n✅ CA 02\nGastos: R$ 1.018,03\nCiclo: R$ 150,00\nLimite da Extensão: R$ 1.365,73\nDivida: R$ 150,00\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: R$ 1.439,58\n[Já criada - altera moeda]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.382,15\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: R$ 1.382,15\n[Já criada - altera moeda]\n\n✅ CA 06\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 07\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 08\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 09\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 10\nSem Gasto\n[Já criada - altera moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2018\n• CA principal com ciclo de R$ 3K\n• 3 CAs já criadas e sem uso",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 36.028,26",
-   "desde": "2026-12-08",
-   "ativoId": "flm4ctgts0hbz8stjv90"
-  },
-  {
    "code": "4GSPMM",
    "preco": 1590.0,
    "texto": "💰 Gastos Totais: R$ 5.320,23\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 417,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 4.960,48\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.493,55\nLimite Diário Meta: R$ 1.004,28\n\n✅ CA 02\nGastos: R$ 237,10 PRÉ-PAGA\nLimite da Extensão: R$ 1.493,55\nLimite Diário Meta: R$ 1.493,55\n\n✅ CA 03\nGastos: R$ 122,65\nCiclo: R$ 17,00\nLimite da Extensão: R$ 1.493,55\nLimite Diário Meta: R$ 195,53\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• 3 CAs com histórico de gastos e sem dívidas\n• Limite Diário Meta de até R$ 1.493,55",
@@ -102,18 +79,6 @@
    "gastos": "R$ 93.546,83",
    "desde": "2026-11-25",
    "ativoId": "7pdne7m09byzdosvyw3h"
-  },
-  {
-   "code": "4RROMA",
-   "preco": 3500.0,
-   "texto": "💰 Gastos Totais: R$ 49.539,24\n🧧 Ano de criação: 11/07/2021\n⭐️ 5 Contas de Anúncios\n✅ BM Verificada\n🏌️ Rodou Nicho White\n☑️ API 250 disparos\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 49.539,24 PRÉ-PAGA\nLimite da Extensão: R$ 2.294,08\nLimite Diário Meta: R$ 2.294,08\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada, criada em 2021\n• Mais de R$ 49,5K em gastos acumulados\n• CA principal PRÉ-PAGA\n• Limite da extensão superior a R$ 2,2K",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 49.539,24",
-   "desde": "2026-12-02",
-   "ativoId": "4nu5fdu91ocu8fu3glsq"
   },
   {
    "code": "AMERICAN",
@@ -380,30 +345,6 @@
    "ativoId": "a-paloma4"
   },
   {
-   "code": "PORTOIMO",
-   "preco": 6400.0,
-   "texto": "💰 Gastos Totais: R$ 241.965,99\n🧧 Ano de criação: 11/04/2018\n⭐️ 7 Contas de Anúncios\n♻️ Ciclo Total: R$ 2.050,00 + Saldo: R$ 777,00\n🏌️ Rodou Nicho White - Imóveis\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 131.609,89\nCiclo: R$ 1.000,00\nLimite Meta Diário: R$ 953,45\nLimite da Extensão: NO LIMIT\n\n✅ CA 02\nGastos: R$ 66.637,11\nCiclo: R$ 450,00\nLimite da Extensão: NO LIMIT\nLimite Meta Diário: 1.417,76\nDívida: R$ 453,80\n\n✅ CA 03\nGastos: R$ 26.356,31 PRÉ-PAGA\nLimite Meta Diário: R$ 2.159,73\nLimite da Extensão: NO LIMIT\n\n✅ CA 04\nGastos: R$ 15.110,20 PRÉ-PAGA\nLimite da Extensão: NO LIMIT\n\n✅ CA 05\nGastos: R$ 1.952,48 PRÉ-PAGA\nLimite da Extensão: NO LIMIT\nSaldo Disponível: R$ 777,00\n\n✅ CA 06\nGastos: R$ 300,00 PRÉ-PAGA\nLimite da Extensão: NO LIMIT\nLimite Meta Diário: R$ 86.680,64\n\n✅ CA 07\nGastos: R$ 1.934,43\nCiclo: R$ 600,00\nLimite da Extensão: NO LIMIT\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2018\n• Mais de R$ 241K em gastos acumulados\n• 7 CAs com extensão NO LIMIT\n• 6 CAs com histórico de gastos\n• R$ 777,00 de saldo disponível\n• Ciclo total de R$ 2.050,00\n• Dívida total de R$ 454,29",
-   "tier": "3",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 241.965,99",
-   "desde": "2026-11-18",
-   "ativoId": "n9l5hx792lced2x37y8t"
-  },
-  {
-   "code": "PP14",
-   "preco": 1900.0,
-   "texto": "💰 Gastos Totais: R$ 14.432,51\n🧧 Ano de criação: 04/02/2019\n⭐️ 10 Contas de Anúncios\n✅ BM Verificada em 2024\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 14.432,51 PRÉ-PAGA\nLimite Diário Meta: R$ 279,00\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2019\n• Verificação empresarial realizada em 2024\n• CA PRÉ-PAGA com mais de R$ 14K em gastos\n• Estrutura com capacidade para 10 CAs",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 14.432,51",
-   "desde": "2026-12-10",
-   "ativoId": "a-pp14"
-  },
-  {
    "code": "PREMIUM",
    "preco": 4900.0,
    "texto": "💰 Gastos Totais: R$ 100.252,60\n🧧 Ano de criação: 07/06/2024\n⭐️ 10 Contas de Anúncios\n🌎 Moedas: BRL/USD\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 100.252,60 PRÉ-PAGA\nLimite da Extensão: R$ 1.576,66\nLimite Diário Meta: R$ 1.576,66\n\n✅ CA 02 — USD\nSem Gasto\nLimite da Extensão: US$ 250,00 (R$ 1.487,38)\n[Já criada - altera moeda]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Mais de R$ 100K em gastos acumulados\n• Estrutura com capacidade para 10 CAs\n• CA principal PRÉ-PAGA e sem dívidas\n• 1 CA em dólar já criada e sem uso\n• 8 CAs disponíveis para criação",
@@ -502,6 +443,22 @@
  ],
  "vendidas": [
   {
+   "code": "4RROMA",
+   "data": "2026-12-14"
+  },
+  {
+   "code": "PORTOIMO",
+   "data": "2026-12-12"
+  },
+  {
+   "code": "36KRAFAE",
+   "data": "2026-12-12"
+  },
+  {
+   "code": "INFRO",
+   "data": "2026-12-12"
+  },
+  {
    "code": "WJBRASILOFIJG",
    "data": "2026-12-12"
   },
@@ -592,14 +549,6 @@
   {
    "code": "RAFA",
    "data": "2026-12-07"
-  },
-  {
-   "code": "BOOT",
-   "data": "2026-12-05"
-  },
-  {
-   "code": "LUIZC",
-   "data": "2026-12-05"
   }
  ],
  "cambio": {
