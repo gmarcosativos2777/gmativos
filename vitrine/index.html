@@ -3,9 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Vitrine GM Ativos | BMs de contingência disponíveis agora</title>
-<meta name="description" content="Estoque atualizado de BMs de contingência da GM Ativos: com gastos, verificadas, TIER 3, em real e dólar. Pronta entrega.">
-<link rel="canonical" href="https://gmativos.com/vitrine/">
+<title>Vitrine GM Ativos | BMs de contingência disponíveis agora</title><meta name="description" content="Estoque atualizado de BMs de contingência da GM Ativos: com gastos, verificadas, TIER 3, em real e dólar. Pronta entrega."><link rel="canonical" href="https://gmativos.com/vitrine/">
 <meta name="theme-color" content="#0a0a0a">
 
 <style>
@@ -46,6 +44,10 @@ select{padding:11px 10px;border:1px solid var(--line);border-radius:12px;backgro
 .card h3 small{color:var(--mute);font-weight:600;font-size:11px;letter-spacing:.04em}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:#222;color:#cfcfcf}
+.cas:not(.open)>.xtra{display:none}
+.mais-ca{margin-top:2px;background:transparent;border:1px dashed var(--line);color:#4ade80;border-radius:10px;padding:8px 10px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;text-align:center}
+.mais-ca:hover{background:#0f1a12}
+.isento{color:#4ade80;font-weight:600;font-size:.92em}
 .tag.t3{background:#2e2711;color:var(--gold)}.tag.usd{background:#12233a;color:#8ec5ff}.tag.ver{background:#13291b;color:#4ade80}
 .gastos{font-size:13px;color:var(--mute)}.gastos b{color:var(--ink);font-weight:600}
 .preco{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:auto}
@@ -440,6 +442,8 @@ function passa(i){const p=i.preco||0;
   
   if(filtro==='gringa')return isGr(i);if(filtro==='brl')return !isGr(i);if(filtro==='t3')return i.tier==='3';if(filtro==='ver')return i.verif;
   if(filtro==='ate1500')return p&&p<=1500;if(filtro==='1500a3000')return p>1500&&p<=3000;if(filtro==='mais3000')return p>3000;return true}
+T.pt.maisCA=n=>`+ ver mais ${n} ${n>1?'contas':'conta'} de anúncio`;T.en.maisCA=n=>`+ see ${n} more ad account${n>1?'s':''}`;T.es.maisCA=n=>`+ ver ${n} ${n>1?'cuentas':'cuenta'} más`;
+T.pt.menosCA='− mostrar menos';T.en.menosCA='− show less';T.es.menosCA='− mostrar menos';
 function render(){
   const hoje=new Date();hoje.setHours(0,0,0,0);const lim=new Date(hoje);lim.setDate(lim.getDate()-7);
   const vend=D.vendidas.filter(v=>new Date(v.data+'T12:00:00')>=lim).sort((a,b)=>b.data.localeCompare(a.data));
@@ -458,12 +462,13 @@ function render(){
     <div class="topo"><h3>BM GMARCOS ${esc(i.code)}</h3>${novo?`<span class="novo">${t('nova')}</span>`:''}</div>
     ${meta?`<div class="meta">${meta}</div>`:''}
     ${P.head.length?`<div class="post">${(()=>{const gr=isGr(i),ix=gr?P.head.findIndex(h=>/contas? de an[uú]ncio/i.test(h)):-1,ise=`<div class="isento">✅ ${t('isento')}</div>`;return P.head.map((h,j)=>`<div${/TIER\s*\d/i.test(h)?' class="tierline"':''}>${esc(tr(h))}</div>`+(j===ix?ise:'')).join('')+(gr&&ix<0?ise:'')})()}</div>`:''}
-    ${P.cas.length?`<div class="cas">${P.cas.map(c=>{const sg=c.v.some(v=>/^sem gastos?$/i.test(v.trim()))&&!c.v.some(v=>/altera moeda/i.test(v));const vv=sg?c.v.filter(v=>!/^sem gastos?$/i.test(v.trim())):c.v;return sg?`<div class="ca mini"><b>${esc(tr(c.t))}</b> ${vv.map(v=>esc(tr(v))).join(' · ')}</div>`:`<div class="ca"><div class="cat">✅ ${esc(tr(c.t))}</div>${vv.map(v=>`<div>${esc(tr(v))}</div>`).join('')}</div>`}).join('')}</div>`:''}
+    ${P.cas.length?`<div class="cas">${P.cas.map((c,ci)=>{const sg=c.v.some(v=>/^sem gastos?$/i.test(v.trim()))&&!c.v.some(v=>/altera moeda/i.test(v));const vv=sg?c.v.filter(v=>!/^sem gastos?$/i.test(v.trim())):c.v;const xc=ci>=3?' xtra':'';return sg?`<div class="ca mini${xc}"><b>${esc(tr(c.t))}</b> ${vv.map(v=>esc(tr(v))).join(' · ')}</div>`:`<div class="ca${xc}"><div class="cat">✅ ${esc(tr(c.t))}</div>${vv.map(v=>`<div>${esc(tr(v))}</div>`).join('')}</div>`}).join('')}${P.cas.length>3?`<button class="mais-ca" data-n="${P.cas.length-3}">${T[L].maisCA(P.cas.length-3)}</button>`:''}</div>`:''}
     ${(()=>{const q=qualifica(i);return q?`<div class="quali"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg><span>${esc(q)}</span></div>`:''})()}
     <div class="preco"><div>${i.preco?`<b>${money(i.preco)}</b>`:`<b style="font-size:18px">${t('consulte')}</b>`}<small class="pg"><svg class="pgic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg>${t('pgHint')}</small></div><span class="uni">${t('pronta')}</span></div>
     <div class="acoes"><button class="btn ic" data-cp="${esc(i.code)}" title="${t('copiar')}" aria-label="${t('copiar')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button><a class="btn wa" target="_blank" rel="noopener" href="${wa(T[L].msg(i.code,i.preco?money(i.preco):''))}">${WA}${t('quero')}</a></div></div>`};
   const grupos=[[t('sTop'),l.filter(i=>i.tier==='3')],[t('sVer'),l.filter(i=>i.tier!=='3'&&i.verif)],[t('sOut'),l.filter(i=>i.tier!=='3'&&!i.verif)]];
   let k=0;$('#grid').innerHTML=l.length?grupos.filter(g=>g[1].length).map(([tt,g],gi)=>`<div class="secao${tt===t('sTop')?' top':''}">${tt} <small>${g.length}</small></div>`+g.map(i=>card(i,k++)).join('')).join(''):`<div class="empty">${t('nada')}</div>`;
+  document.querySelectorAll('.mais-ca').forEach(b=>b.onclick=()=>{const w=b.parentElement,o=w.classList.toggle('open');b.textContent=o?t('menosCA'):T[L].maisCA(+b.dataset.n)});
   document.querySelectorAll('[data-cp]').forEach(b=>b.onclick=async()=>{const i=D.disponiveis.find(x=>x.code===b.dataset.cp);if(!i)return;
     const txt=`BM GMARCOS ${i.code} 🐍\n\n${tr(i.texto)}\n\n💰 ${i.preco?money(i.preco):t('consulte')}\n📲 wa.me/${FONE}`;
     try{await navigator.clipboard.writeText(txt);b.style.color='#4ade80';setTimeout(()=>b.style.color='',1200)}catch(_){}});
