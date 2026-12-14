@@ -182,7 +182,8 @@ footer{margin-top:28px;text-align:center;color:#6f6f6f;font-size:12px;line-heigh
 .termos-btn svg{width:15px;height:15px}.termos-btn:hover{color:var(--ink)}
 .topbar .idioma{margin-left:0!important}
 @media(max-width:420px){.termos-btn span{font-size:11.5px}}
-.guia-btn{text-decoration:none}.guia-btn+.termos-btn{margin-left:0}
+.guia-btn{text-decoration:none}
+.chip-guia{text-decoration:none;border-color:rgba(212,175,55,.55)!important;color:var(--gold)!important;display:inline-flex;align-items:center}.guia-btn+.termos-btn{margin-left:0}
 .termos-btn span{white-space:nowrap}
 @media(max-width:400px){.guia-btn svg{display:none}.termos-btn{gap:3px;padding:5px 2px}.termos-btn span{font-size:11px}.natal{font-size:11px;padding:4px 8px}}
 .tm{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center}
@@ -342,7 +343,7 @@ body.natal-c .topbar .natal{display:none}.topbar .idioma{margin-left:auto}
   <div class="barra" id="loja">
   <div class="tabs"><button class="on" data-t="disp"><span data-i="disp">Disponíveis</span> <b class="pill" id="nD">0</b></button><button data-t="vend"><span data-i="vend">Vendidas recentes</span> <b class="pill" id="nV">0</b></button></div>
   <div id="filtros" class="filtros">
-    <div class="chipwrap" id="cw"><div class="chips" id="chips"><button class="chip on" data-f="todas"><span data-i="todas">Todas</span> <small id="mT"></small></button><button class="chip" data-f="t3">TIER 3</button><button class="chip" data-f="ver" data-i="verifs">Verificadas</button><button class="chip" data-f="brl"><span data-i="real">Real</span> <small id="mR"></small></button><button class="chip" data-f="gringa"><span data-i="gringa">🌎 Gringa</span> <small id="mU"></small></button><button class="chip" data-f="ate1500" data-i="f1">🌱 Pré-escala</button><button class="chip" data-f="1500a3000" data-i="f2">📈 Escala mediana</button><button class="chip" data-f="mais3000" data-i="f3">🚀 Escala máxima</button></div></div>
+    <div class="chipwrap" id="cw"><div class="chips" id="chips"><button class="chip on" data-f="todas"><span data-i="todas">Todas</span> <small id="mT"></small></button><button class="chip" data-f="t3">TIER 3</button><button class="chip" data-f="ver" data-i="verifs">Verificadas</button><button class="chip" data-f="brl"><span data-i="real">Real</span> <small id="mR"></small></button><button class="chip" data-f="gringa"><span data-i="gringa">🌎 Gringa</span> <small id="mU"></small></button><button class="chip" data-f="ate1500" data-i="f1">🌱 Pré-escala</button><button class="chip" data-f="1500a3000" data-i="f2">📈 Escala mediana</button><button class="chip" data-f="mais3000" data-i="f3">🚀 Escala máxima</button><a class="chip chip-guia" href="/guia-bm/" target="_blank" rel="noopener" data-i="guiaChip">📘 Guia de BMs</a></div></div>
   </div>
   <div class="deslize" id="dz" data-i="deslize">Deslize para ver mais filtros →</div>
   </div>
@@ -446,7 +447,7 @@ function passa(i){const p=i.preco||0;
   if(filtro==='gringa')return isGr(i);if(filtro==='brl')return !isGr(i);if(filtro==='t3')return i.tier==='3';if(filtro==='ver')return i.verif;
   if(filtro==='ate1500')return p&&p<=1500;if(filtro==='1500a3000')return p>1500&&p<=3000;if(filtro==='mais3000')return p>3000;return true}
 T.pt.maisCA=n=>`+ ver mais ${n} ${n>1?'contas':'conta'} de anúncio`;T.en.maisCA=n=>`+ see ${n} more ad account${n>1?'s':''}`;T.es.maisCA=n=>`+ ver ${n} ${n>1?'cuentas':'cuenta'} más`;
-T.pt.guiaBM='Guia de BMs';T.en.guiaBM='BM guide';T.es.guiaBM='Guía de BMs';if(matchMedia('(max-width:400px)').matches){T.pt.guiaBM='Guia';T.en.guiaBM='Guide';T.es.guiaBM='Guía';T.pt.termos='Termos';T.en.termos='Terms';T.es.termos='Términos'}
+T.pt.guiaChip=T.en.guiaChip=T.es.guiaChip='';T.pt.guiaChip='📘 Guia de BMs';T.en.guiaChip='📘 BM guide';T.es.guiaChip='📘 Guía de BMs';T.pt.guiaBM='Guia de BMs';T.en.guiaBM='BM guide';T.es.guiaBM='Guía de BMs';if(matchMedia('(max-width:400px)').matches){T.pt.guiaBM='Guia';T.en.guiaBM='Guide';T.es.guiaBM='Guía';T.pt.termos='Termos';T.en.termos='Terms';T.es.termos='Términos'}
 T.pt.menosCA='− mostrar menos';T.en.menosCA='− show less';T.es.menosCA='− mostrar menos';
 function render(){
   const hoje=new Date();hoje.setHours(0,0,0,0);const lim=new Date(hoje);lim.setDate(lim.getDate()-7);
@@ -479,7 +480,7 @@ function render(){
   
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{aba=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));render()});
-document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));render()});
+document.querySelectorAll('.chip[data-f]').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;document.querySelectorAll('.chip[data-f]').forEach(x=>x.classList.toggle('on',x===b));render()});
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;aplicaLang();
   try{const a=new Date(d.atualizado);$('#atuTop').textContent=a.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' · '+a.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(_){}
   render()}).catch(()=>{$('#grid').innerHTML=`<div class="empty">${t('erro')}</div>`});
