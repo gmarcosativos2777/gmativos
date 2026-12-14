@@ -1,6 +1,50 @@
 {
- "atualizado": "2026-12-14T19:10:00-03:00",
+ "atualizado": "2026-12-14T20:05:00-03:00",
  "disponiveis": [
+  {
+   "code": "PP5.4K",
+   "preco": 1300.0,
+   "texto": "💰 Gastos Totais: R$ 5.446,47\n🧧 Ano de criação: 2022\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 50,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 5.446,47\nCiclo: R$ 50,00\nLimite da Extensão: R$ 154,63\nLimite Diário Meta: R$ 154,63\nDívida: R$ 16,51\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2022\n• Mais de R$ 5,4K em gastos acumulados\n• CA principal com ciclo de cobrança\n• Ao vivo no Instagram ativo",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 5.446,47",
+   "desde": "2026-12-14"
+  },
+  {
+   "code": "P8B09",
+   "preco": 1500.0,
+   "texto": "💰Gastos: 0,00\n🧧 Ano de criação: 01/10/2019\n⭐️ 10 Contas de Anúncios\n🛜 TIER 2\n\n✅ CA 01 a 06\n[Já criadas]\n\n✅ CA 07 a 10\nSem Gasto\n[Disponíveis para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2019\n• 6 CAs já criadas\n• 4 CAs disponíveis para criação\n• Apresenta função AO VIVO no Instagram\nAPRESENTA FUNÇÃO AO VIVO NO INSTAGRAM",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "0,00",
+   "desde": "2026-12-14"
+  },
+  {
+   "code": "MBM04",
+   "preco": 7900.0,
+   "texto": "💰 Gastos Totais: R$ 435.291,47\n🧧 Ano de criação: 17/12/2020\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo Total: R$ 300,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 435.291,47\nCiclo: R$ 300,00\nLimite da Extensão: R$ 28.497,45\nLimite Diário Meta: R$ 28.497,45\n\n✅ CA 02\nSem Gasto\nLimite da Extensão: R$ 1.445,33\n[Já criada - altera moeda]\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: R$ 1.445,33\n[Já criada - altera moeda]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.445,33\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: R$ 1.445,33\n[Já criada - altera moeda]\n\n✅ CA 06 a 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• Mais de R$ 435K em gastos acumulados\n• CA principal com limite de R$ 28,4K\n• 4 CAs já criadas sem uso\n• 5 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 435.291,47",
+   "desde": "2026-12-14"
+  },
+  {
+   "code": "DROP",
+   "preco": 2000.0,
+   "texto": "💰 Gastos Totais: R$ 4.496,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.030,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 2.900,00\nCiclo: R$ 600,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 1.500,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nGastos: R$ 96,00\nCiclo: R$ 30,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.400,00\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• 3 CAs com histórico de gastos e ciclos de cobrança\n• 1 CA criada sem uso\n• Ao vivo no Instagram on",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 4.496,00",
+   "desde": "2026-12-14"
+  },
   {
    "code": "€135K",
    "preco": 39000.0,
@@ -10,28 +54,6 @@
    "usd": false,
    "verif": false,
    "gastos": "€ 135.000,00 (R$ 837.000,00)",
-   "desde": "2026-12-12"
-  },
-  {
-   "code": "Z10API",
-   "preco": 2200.0,
-   "texto": "💰 Gastos Totais: R$ 7.700,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 400,00\n✅ BM Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n📲 API WHATSAPP 2K\n\n✅ CA 01\nGastos: R$ 4.700,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 3.000,00 PRÉ-PAGA\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada\n• API WHATSAPP com 2K disparos liberados\n• 3 CAs disponíveis para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 7.700,00",
-   "desde": "2026-12-12"
-  },
-  {
-   "code": "PFO008",
-   "preco": 2800.0,
-   "texto": "💰 Gastos Totais: R$ 24.220,12\n🧧 Ano de criação: 2023\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 567,80\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 15.769,20 PRÉ-PAGA\nLimite da Extensão: R$ 4.598,38\nLimite Diário Meta: R$ 4.598,38\n\n✅ CA 02\nGastos: R$ 3.444,69\nCiclo: R$ 205,00\nLimite da Extensão: R$ 5.159,25\nLimite Diário Meta: R$ 5.159,25\nDívida: R$ 43,47*\n\n✅ CA 03\nGastos: R$ 2.534,21\nCiclo: R$ 37,00\nLimite da Extensão: R$ 6.004,59\nLimite Diário Meta: R$ 6.004,59\nDívida: R$ 6,25*\n\n✅ CA 04\nGastos: R$ 2.320,26\nCiclo: R$ 280,00\nLimite da Extensão: R$ 4.732,94\nLimite Diário Meta: R$ 4.732,94\nDívida: R$ 196,94*\n\n✅ CA 05\nGastos: US$ 26,51 (R$ 151,76)\nCiclo: US$ 8,00 (R$ 45,80)\nLimite da Extensão: US$ 853,09 (R$ 4.883,60)\nLimite Diário Meta: US$ 853,09 (R$ 4.883,60)\nDívida: US$ 7,70 (R$ 44,08)*\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• 5 CAs com histórico de gastos\n• Estrutura híbrida em BRL e USD\n• Mais de R$ 25K em limites de extensão somados\n• 4 CAs rodaram recentemente",
-   "tier": "2",
-   "jg": false,
-   "usd": true,
-   "verif": false,
-   "gastos": "R$ 24.220,12",
    "desde": "2026-12-12"
   },
   {
@@ -432,6 +454,14 @@
   }
  ],
  "vendidas": [
+  {
+   "code": "PFO008",
+   "data": "2026-12-14"
+  },
+  {
+   "code": "Z10API",
+   "data": "2026-12-14"
+  },
   {
    "code": "4RROMA",
    "data": "2026-12-14"
