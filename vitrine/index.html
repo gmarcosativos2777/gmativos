@@ -370,7 +370,7 @@ body.natal-c .topbar .natal{display:none}.topbar .idioma{margin-left:auto}
 const FONE='5562999823697';
 const WA=`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><circle cx="8" cy="11" r="1.3" fill="#fff"/><circle cx="12" cy="11" r="1.3" fill="#fff"/><circle cx="16" cy="11" r="1.3" fill="#fff"/></svg>`;
 const $=s=>document.querySelector(s);
-const moeda1=i=>{if(i._m!==undefined)return i._m;const tx=i.texto||'';const m=tx.match(/✅\s*CA\s*0?1\b[^\n]*(?:\n(?!\s*\n)[^\n]*)*/);let r=null;if(m){const b=m[0];r=/€|\bEUR\b/.test(b)?'eur':/US\$|\bUSD\b/.test(b)?'usd':'brl'}else r=/€|\bEUR\b/.test(tx)?'eur':i.usd?'usd':'brl';return i._m=r};
+const moeda1=i=>{if(i._m!==undefined)return i._m;if(i.gringa)return i._m=(/€|\bEUR\b/.test(i.texto||'')&&!/US\$|\bUSD\b/.test(i.texto||''))?'eur':'usd';const tx=i.texto||'';const m=tx.match(/✅\s*CA\s*0?1\b[^\n]*(?:\n(?!\s*\n)[^\n]*)*/);let r=null;if(m){const b=m[0];r=/€|\bEUR\b/.test(b)?'eur':/US\$|\bUSD\b/.test(b)?'usd':'brl'}else r=/€|\bEUR\b/.test(tx)?'eur':i.usd?'usd':'brl';return i._m=r};
 const isEur=i=>moeda1(i)==='eur';
 const isUsd=i=>moeda1(i)==='usd';
 const isGr=i=>moeda1(i)!=='brl';
