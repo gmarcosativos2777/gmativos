@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-15T13:45:00-03:00",
+ "atualizado": "2026-12-15T14:30:00-03:00",
  "disponiveis": [
+  {
+   "code": "BM02IG",
+   "preco": 2500.0,
+   "texto": "💰 Gastos Totais: R$ 40.045,10\n🧧 Ano de criação: 2023\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 240,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 36.132,07\nCiclo: R$ 30,00\nLimite da Extensão: R$ 1.269,00\nLimite Meta Diário: R$ 640,00\n\n✅ CA 02\nGastos: R$ 300,00\nCiclo: R$ 43,00\nLimite da Extensão: R$ 1.269,00\nDivid. R$ 43,85\n\n✅ CA 03\nGastos: R$ 3.523,95\nCiclo: R$ 43,00\nLimite da Extensão: R$ 1.269,00\nLimite Meta Diário: R$ 1.269,00\nDivid. R$ 44,85\n\n✅ CA 04\nGastos: R$ 89,08\nCiclo: R$ 124,00\nLimite da Extensão: R$ 1.269,00\nLimite Meta Diário: R$ 573,41\n\n✅ CA 05\nSem Gasto\n[Ja Criada - Altera Moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Estrutura 2023 — TIER 2\n• 4 CAs com Histórico de Gastos\n• Histórico de Operação em Nicho White",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 40.045,10",
+   "desde": "2026-12-15",
+   "ativoId": "c-bm02ig"
+  },
   {
    "code": "DVL",
    "preco": 1600.0,
@@ -539,10 +551,6 @@
   },
   {
    "code": "SAMBA",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "BM02IG",
    "data": "2026-12-11"
   },
   {
