@@ -370,8 +370,10 @@ body.natal-c .topbar .natal{display:none}.topbar .idioma{margin-left:auto}
 const FONE='5562999823697';
 const WA=`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><circle cx="8" cy="11" r="1.3" fill="#fff"/><circle cx="12" cy="11" r="1.3" fill="#fff"/><circle cx="16" cy="11" r="1.3" fill="#fff"/></svg>`;
 const $=s=>document.querySelector(s);
-const isGr=i=>i.usd||isEur(i);
-const isEur=i=>i.eur||/€|\bEUR\b/.test(i.texto||'');
+const moeda1=i=>{if(i._m!==undefined)return i._m;const tx=i.texto||'';const m=tx.match(/✅\s*CA\s*0?1\b[^\n]*(?:\n(?!\s*\n)[^\n]*)*/);let r=null;if(m){const b=m[0];r=/€|\bEUR\b/.test(b)?'eur':/US\$|\bUSD\b/.test(b)?'usd':'brl'}else r=/€|\bEUR\b/.test(tx)?'eur':i.usd?'usd':'brl';return i._m=r};
+const isEur=i=>moeda1(i)==='eur';
+const isUsd=i=>moeda1(i)==='usd';
+const isGr=i=>moeda1(i)!=='brl';
 const brl=v=>Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
 const money=v=>{if(L==='pt')return brl(v);const r=(D.cambio&&D.cambio.USD)||5.1;const x=Math.round(v/r/5)*5;return '≈ '+x.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2})};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -461,7 +463,7 @@ function render(){
   let l=D.disponiveis.filter(passa);
   l.sort((a,b)=>String(b.desde||'').localeCompare(String(a.desde||''))||(b.preco||0)-(a.preco||0));
   const card=(i,k)=>{const novo=(hoje-new Date(i.desde+'T00:00:00'))/864e5<=3,P=parseAd(i.texto);
-    const meta=(i.usd||i.verif||isEur(i))?[i.usd?t('usd'):isEur(i)?t('eur'):t('brl'),i.verif?t('ver'):''].filter(Boolean).join(' · '):'';
+    const meta=(isGr(i)||i.verif)?[isUsd(i)?t('usd'):isEur(i)?t('eur'):t('brl'),i.verif?t('ver'):''].filter(Boolean).join(' · '):'';
     const pri=[/antiga|criada em (19|20)\d\d/i,/rodou|recente|gastos recentes/i,/verificad/i,/no limit|limite/i,/disparos/i];let d=null;for(const r of pri){d=P.ext.find(e=>r.test(e));if(d)break}d=d||P.ext[0];
     return `<div class="card" style="animation-delay:${Math.min(k,12)*30}ms">
     <div class="topo"><h3>BM GMARCOS ${esc(i.code)}</h3>${novo?`<span class="novo">${t('nova')}</span>`:''}</div>
