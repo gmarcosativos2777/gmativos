@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-14T20:10:00-03:00",
+ "atualizado": "2026-12-15T02:20:00-03:00",
  "disponiveis": [
+  {
+   "code": "CAPITÃO",
+   "preco": 790.0,
+   "texto": "💰 Gastos Totais: R$ 0,00\n🧧 Ano de criação: 26/01/2021\n⭐️ 5 Contas de Anúncios\n🛜 TIER 2\n\n✅ CA 01\nSem Gasto\n[Disponível para criação]\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• 5 CAs disponíveis para criação\n• Nenhuma conta de anúncios criada anteriormente\n• Estrutura sem histórico de gastos informado",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 0,00",
+   "desde": "2026-12-15",
+   "ativoId": "lsi9d237ui8jby2q5i5r"
+  },
   {
    "code": "PFO008",
    "preco": 2800.0,
@@ -555,10 +567,6 @@
   },
   {
    "code": "CALUMGM",
-   "data": "2026-12-08"
-  },
-  {
-   "code": "CAPITAO",
    "data": "2026-12-08"
   },
   {
