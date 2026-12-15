@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-15T02:20:00-03:00",
+ "atualizado": "2026-12-15T02:25:00-03:00",
  "disponiveis": [
+  {
+   "code": "CGM33.2K",
+   "preco": 6900.0,
+   "texto": "💰 Gastos Totais: R$ 33.206,77\n🧧 Ano de criação: 2016\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.321,06\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01 — BRL 🇧🇷\nGastos: R$ 22.782,97\nCiclo: R$ 1.000,00\nLimite da Extensão: R$ 10.025,27\nLimite Diário Meta: R$ 10.025,27\nDívida: R$ 183,53\n\n✅ CA 02 — USD 🇺🇸\nGastos: US$ 664,02 (R$ 3.801,25)\nCiclo: US$ 27,00 (R$ 154,56)\nLimite da Extensão: US$ 9.122,35 (R$ 52.220,60)\nLimite Diário Meta: US$ 9.122,35 (R$ 52.220,60)\nDívida: US$ 13,02 (R$ 74,53)\n\n✅ CA 03 — USD 🇺🇸\nGastos: US$ 505,58 (R$ 2.894,24)\nCiclo: US$ 12,00 (R$ 68,70)\nLimite da Extensão: US$ 4.272,67 (R$ 24.459,33)\nLimite Diário Meta: US$ 4.272,67 (R$ 24.459,33)\n\n✅ CA 04\nGastos: R$ 2.547,57\nCiclo: R$ 52,00\nLimite da Extensão: R$ 53.489,49\nLimite Diário Meta: R$ 53.489,49\n\n✅ CA 05 — USD 🇺🇸\nGastos: US$ 206,17 (R$ 1.180,24)\nCiclo: US$ 8,00 (R$ 45,80)\nLimite da Extensão: US$ 564,03 (R$ 3.228,85)\nLimite Diário Meta: US$ 564,03 (R$ 3.228,85)\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• 5 CAs com histórico de gastos e ciclos de cobrança\n• Estrutura em BRL e USD\n• Limites da extensão somados superiores a R$ 143K\n• 2 CAs com limites individuais superiores a R$ 50K",
+   "tier": "2",
+   "jg": false,
+   "usd": true,
+   "verif": false,
+   "gastos": "R$ 33.206,77",
+   "desde": "2026-12-15",
+   "ativoId": "zqn0w2soqvwb12e7gmju"
+  },
   {
    "code": "CAPITÃO",
    "preco": 790.0,
