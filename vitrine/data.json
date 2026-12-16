@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T14:30:00-03:00",
+ "atualizado": "2026-12-15T22:15:00-03:00",
  "disponiveis": [
   {
    "code": "BM02IG",
@@ -102,17 +102,6 @@
    "usd": false,
    "verif": false,
    "gastos": "R$ 435.291,47",
-   "desde": "2026-12-14"
-  },
-  {
-   "code": "DROP",
-   "preco": 2000.0,
-   "texto": "💰 Gastos Totais: R$ 4.496,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.030,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 2.900,00\nCiclo: R$ 600,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 1.500,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nGastos: R$ 96,00\nCiclo: R$ 30,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.400,00\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• 3 CAs com histórico de gastos e ciclos de cobrança\n• 1 CA criada sem uso\n• Ao vivo no Instagram on",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 4.496,00",
    "desde": "2026-12-14"
   },
   {
@@ -428,18 +417,6 @@
    "ativoId": "c-sidneyjg"
   },
   {
-   "code": "SOLLAR TECH",
-   "preco": 2500.0,
-   "texto": "💰 Gastos Totais: R$ 58.999,75\n🧧 Ano de criação: 08/02/2021\n⭐️ 5 Contas de Anúncios Criadas\n♻️ Ciclo Total: R$ 1.250,00\n🏌️ Rodou Nicho White\n🛜 TIER 3 — NO LIMIT\n\n✅ CA 01\nGastos: R$ 58.999,75\nCiclo: R$ 1.250,00\nLimite da Extensão: NO LIMIT\nDívida: R$ 958,74\n\n✅ CA 02\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Já criada - altera moeda]\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Já criada - altera moeda]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Já criada - altera moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• Estrutura TIER 3 — NO LIMIT\n• Aproximadamente R$ 59K em gastos acumulados\n• CA principal com ciclo de R$ 1.250,00\n• 4 CAs já criadas, sem uso e com possibilidade de alteração de moeda",
-   "tier": "3",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 58.999,75",
-   "desde": "2026-12-10",
-   "ativoId": "wacr3is7rue8brd2su87"
-  },
-  {
    "code": "SUPERC3",
    "preco": 3200.0,
    "texto": "💰 Gastos Totais: R$ 19.838,72\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 2.400,00\n🏌️ Rodou Agência\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 15.595,45\nCiclo: R$ 2.000,00\nLimite da Extensão: R$ 1.493,55\nDívida: R$ 356,07\n\n✅ CA 02\nGastos: R$ 3.581,88\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.493,55\n\n✅ CA 03\nGastos: R$ 411,39 PRÉ-PAGA\nLimite da Extensão: R$ 80.460,76\nLimite Diário Meta: R$ 80.460,76\n\n✅ CA 04\nGastos: R$ 250,00 PRÉ-PAGA\nLimite da Extensão: R$ 75.325,19\nLimite Diário Meta: R$ 75.325,19\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• Histórico de utilização em agência\n• Ciclo total de R$ 2.400,00\n• 2 CAs com limites de extensão superiores a R$ 75K\n• 4 CAs com histórico de gastos",
@@ -489,6 +466,14 @@
   }
  ],
  "vendidas": [
+  {
+   "code": "SOLLAR TECH",
+   "data": "2026-12-15"
+  },
+  {
+   "code": "DROP",
+   "data": "2026-12-15"
+  },
   {
    "code": "MONTRIBELL",
    "data": "2026-12-15"
