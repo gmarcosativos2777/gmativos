@@ -97,17 +97,6 @@
    "desde": "2026-12-12"
   },
   {
-   "code": "PP5.4K",
-   "preco": 1300.0,
-   "texto": "💰 Gastos Totais: R$ 5.446,47\n🧧 Ano de criação: 2022\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 50,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 5.446,47\nCiclo: R$ 50,00\nLimite da Extensão: R$ 154,63\nLimite Diário Meta: R$ 154,63\nDívida: R$ 16,51\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2022\n• Mais de R$ 5,4K em gastos acumulados\n• CA principal com ciclo de cobrança\n• Ao vivo no Instagram ativo",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 5.446,47",
-   "desde": "2026-12-14"
-  },
-  {
    "code": "P8B09",
    "preco": 1500.0,
    "texto": "💰Gastos: 0,00\n🧧 Ano de criação: 01/10/2019\n⭐️ 10 Contas de Anúncios\n🛜 TIER 2\n\n✅ CA 01 a 06\n[Já criadas]\n\n✅ CA 07 a 10\nSem Gasto\n[Disponíveis para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2019\n• 6 CAs já criadas\n• 4 CAs disponíveis para criação\n• Apresenta função AO VIVO no Instagram\nAPRESENTA FUNÇÃO AO VIVO NO INSTAGRAM",
@@ -200,18 +189,6 @@
    "gastos": "R$ 46.604,23",
    "desde": "2026-12-03",
    "ativoId": "a-bba848"
-  },
-  {
-   "code": "CRIA",
-   "preco": 1500.0,
-   "texto": "💰 Gastos Totais: R$ 14.058,70\n🧧 Ano de criação: 16/06/2018\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 75,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 275,00\nCiclo: R$ 75,00\nLimite da Extensão: R$ 1.402,86\nLimite Meta Diário: 1.267,69\n\n✅ CA 02\nGastos: R$ 13.783,70 PRÉ-PAGA\nLimite da Extensão: R$ 1.402,80\nLimite Meta Diário: 1.310,80\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2018\n• Mais de R$ 14K em gastos acumulados\n• 2 CAs com histórico de gastos e sem dívidas\n• Estrutura com CA PRÉ-PAGA e CA com ciclo de cobrança",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 14.058,70",
-   "desde": "2026-11-30",
-   "ativoId": "i1tlklh6ee0q5200wy5c"
   },
   {
    "code": "DEUCHIFRE",
@@ -456,6 +433,10 @@
  ],
  "vendidas": [
   {
+   "code": "PP5.4K",
+   "data": "2026-12-11"
+  },
+  {
    "code": "TOP",
    "data": "2026-12-16"
   },
@@ -542,30 +523,6 @@
   {
    "code": "JKUSD/BRL",
    "data": "2026-12-11"
-  },
-  {
-   "code": "ATELIÊ",
-   "data": "2026-12-09"
-  },
-  {
-   "code": "FSSOLUCOES",
-   "data": "2026-12-09"
-  },
-  {
-   "code": "UPBET",
-   "data": "2026-12-08"
-  },
-  {
-   "code": "ESTÉTICA",
-   "data": "2026-12-08"
-  },
-  {
-   "code": "CALUMGM",
-   "data": "2026-12-08"
-  },
-  {
-   "code": "BM10",
-   "data": "2026-12-08"
   }
  ],
  "cambio": {
