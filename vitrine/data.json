@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-15T20:49:09-03:00",
+ "atualizado": "2026-12-16T23:55:00-03:00",
  "disponiveis": [
+  {
+   "code": "DROP",
+   "preco": 2000.0,
+   "texto": "💰 Gastos Totais: R$ 4.496,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.030,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 2.900,00\nCiclo: R$ 600,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 1.500,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nGastos: R$ 96,00\nCiclo: R$ 30,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.400,00\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• 3 CAs com histórico de gastos e ciclos de cobrança\n• 1 CA criada sem uso\n• Ao vivo no Instagram on",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 4.496,00",
+   "desde": "2026-12-14",
+   "ativoId": "wwbngny6s845bpo2omoq"
+  },
   {
    "code": "BM02IG",
    "preco": 2500.0,
@@ -469,10 +481,6 @@
  "vendidas": [
   {
    "code": "SOLLAR TECH",
-   "data": "2026-12-15"
-  },
-  {
-   "code": "DROP",
    "data": "2026-12-15"
   },
   {
