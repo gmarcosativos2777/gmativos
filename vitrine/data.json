@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T13:55:00-03:00",
+ "atualizado": "2026-12-17T13:56:00-03:00",
  "disponiveis": [
   {
    "code": "RAYANEGM",
@@ -213,18 +213,6 @@
    "gastos": "R$ 29.571,05",
    "desde": "2026-11-30",
    "ativoId": "z2y4krfl6f3xsc7eili1"
-  },
-  {
-   "code": "ENGE P.",
-   "preco": 790.0,
-   "texto": "💰 Gastos Totais: R$ 4.036,00\n🧧 Ano de criação: 2021\n⭐️ 3 Contas de Anúncios\n♻️ Ciclo Total: R$ 400,00\n\n✅ CA 01\nGastos: R$ 4.036,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 2.810,33\nSem Dívidas\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Histórico de Gastos de R$ 4K\n• Ciclo de Cobrança de R$ 400\n• Limite da Extensão acima de R$ 2,8K\n• 2 CAs Disponíveis para Criação\n• Pronta para Início de Operação",
-   "tier": null,
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 4.036,00",
-   "desde": "2026-10-12",
-   "ativoId": "c-enge-p"
   },
   {
    "code": "EVENTOS",
