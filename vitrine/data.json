@@ -452,33 +452,17 @@
    "gastos": "R$ 1.237,24",
    "desde": "2026-12-10",
    "ativoId": "c-tigrinhojg"
-  },
-  {
-   "code": "TOP",
-   "preco": 5000.0,
-   "texto": "💰 Gastos Totais: US$ 90.000,00 = R$ 490.000,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: US$ 971,00 = R$ 5.050,00\n✅ Verificada USA\n☑️ 2k disparos via API\n🛜TIER 3\n- Fuso: Ásia + 6\n\n✅ CA 01\nGastos: US$ 80.000,00 = R$ 420.000,00\nCiclo: US$ 600,00 = R$ 3.120,00\nLimite da Extensão: NO LIMIT\nLimite Meta Diário: US$ 305,06 = 1.530,00\nSaldo Add: US$ 319,34 = R$ 1.626,00\n\n✅ CA 02\nGastos: US$ 6.938,00 = R$ 36.077,00\nCiclo: US$ 210,00 = R$ 1.092,00\nLimite da Extensão: NO LIMIT\n\n❌ CA 03\n\n✅ CA 04\nGastos: US$ 669,14 = R$ 3.479,52\nCiclo US$ 55,00 = R$ 280,00\nLimite da Extensão: NO LIMIT\nLimite Meta Diário: US$ 105,06 = 525,00\nSaldo Add: 49,44  = R$ 252,15\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• 4 CAs com Histórico de Gastos\n• Estrutura NO LIMIT — TIER 3\n• BM FORTE- Rodou Recentemente C1 - C4 10/10\n• BM com saldo add US$ 360 = 1.800,00",
-   "tier": "3",
-   "jg": false,
-   "usd": true,
-   "verif": true,
-   "gastos": "US$ 90.000,00 = R$ 490.000,00",
-   "desde": "2026-10-07",
-   "ativoId": "p-top-fashion"
-  },
-  {
-   "code": "22k",
-   "preco": 2500.0,
-   "texto": "💰 Gastos Totais: US$ 4.488,27 (R$ 22.622,90)\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios Ativas\n♻️ Ciclo Total: US$ 107,00 (R$ 539,33)\n✅ Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01 — USD\nGastos: US$ 4.488,27 (R$ 22.622,90)\nCiclo: US$ 7\nLimite da Extensão: US$ 250,00 (R$ 1.260,11)\nDívida: US$ 99,10 (R$ 499,51)\n\n✅ CA 02\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 03\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 04\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\n[Já criada - altera moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• Mais de US$ 4,4K em gastos acumulados\n• Conta principal em USD com histórico de gastos\n• 4 CAs já criadas com alteração de moeda\n• Isenta dos 12,5% de imposto, conforme informado",
-   "tier": "2",
-   "jg": false,
-   "usd": true,
-   "verif": true,
-   "gastos": "US$ 4.488,27 (R$ 22.622,90)",
-   "desde": "2026-11-06",
-   "ativoId": "a-bm-dlar"
   }
  ],
  "vendidas": [
+  {
+   "code": "TOP",
+   "data": "2026-12-16"
+  },
+  {
+   "code": "22k",
+   "data": "2026-12-16"
+  },
   {
    "code": "SOLLAR TECH",
    "data": "2026-12-15"
