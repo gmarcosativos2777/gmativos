@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-16T23:55:00-03:00",
+ "atualizado": "2026-12-17T13:55:00-03:00",
  "disponiveis": [
+  {
+   "code": "RAYANEGM",
+   "preco": 2300.0,
+   "texto": "💰 Gastos Totais: R$ 9.499,54\n🧧 Ano de criação: 28/12/2017\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.400,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 4.808,39\nCiclo: R$ 600,00\nLimite da Extensão: R$ 1.454,69\nLimite Diário Meta: R$ 1.454,69\n\n✅ CA 02\nGastos: R$ 4.691,15\nCiclo: R$ 800,00\nLimite da Extensão: R$ 1.738,58\nLimite Diário Meta: R$ 1.738,58\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, rara de 2017\n• Mais de R$ 9,4K em gastos acumulados\n• Ciclo total de R$ 1.400,00\n• Estrutura TIER 2",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 9.499,54",
+   "desde": "2026-12-17",
+   "ativoId": "p-rayane"
+  },
   {
    "code": "DROP",
    "preco": 2000.0,
@@ -380,18 +392,6 @@
    "gastos": "R$ 5.094,39",
    "desde": "2026-12-02",
    "ativoId": "dv69yg8dt3n8eyfetlpw"
-  },
-  {
-   "code": "PALOMA4",
-   "preco": 690.0,
-   "texto": "💰 Gastos Totais informados: R$ 0,00\n🧧 Ano de criação: 2022\n⭐️ 4 Contas de Anúncios\n🛜 TIER 2\n\n✅ CA 01\nSem Gasto\nLimite da Extensão: R$ 1.496,26\n[Já criada - altera moeda]\n\n✅ CA 02\n[Já criada - altera moeda]\n\n✅ CA 03\n[Já criada - altera moeda]\n\n✅ CA 05\n[Já criada - altera moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM criada em 2022\n• Estrutura TIER 2 com 4 CAs já criadas\n• 1 CA disponível para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "informados: R$ 0,00",
-   "desde": "2026-11-27",
-   "ativoId": "a-paloma4"
   },
   {
    "code": "PREMIUM",
