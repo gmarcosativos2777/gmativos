@@ -1,6 +1,40 @@
 {
- "atualizado": "2026-12-17T13:56:00-03:00",
+ "atualizado": "2026-12-18T15:05:00-03:00",
  "disponiveis": [
+  {
+   "code": "CREATO",
+   "preco": 2800.0,
+   "texto": "💰 Gastos Totais: R$ 25.237,98\n🧧 Ano de criação: 2018\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.400,00\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 17.169,53\nCiclo: R$ 800,00\nLimite da Extensão: R$ 1.721,44\nLimite Diário Meta: R$ 1.721,44\n\n✅ CA 02\nGastos: R$ 8.068,45\nCiclo: R$ 600,00\nLimite da Extensão: R$ 1.446,53\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2018\n• Histórico de mais de R$ 25K em gastos acumulados\n• 8 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 25.237,98",
+   "desde": "2026-12-18"
+  },
+  {
+   "code": "EMPRESA",
+   "preco": 1500.0,
+   "texto": "💰 Gastos Totais: R$ 10.729,00\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 150,00\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 10.729,00\nCiclo: R$ 150,00\nLimite da Extensão: R$ 1.446,53\nSem Dívidas\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• Histórico de mais de R$ 10,7K em gastos\n• CA principal sem dívidas\n• 4 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 10.729,00",
+   "desde": "2026-12-18"
+  },
+  {
+   "code": "PP5.4K",
+   "preco": 1300.0,
+   "texto": "💰 Gastos Totais: R$ 5.446,47\n🧧 Ano de criação: 2022\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 50,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 5.446,47\nCiclo: R$ 50,00\nLimite da Extensão: R$ 154,63\nLimite Diário Meta: R$ 154,63\nDívida: R$ 16,51\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2022\n• Mais de R$ 5,4K em gastos acumulados\n• CA principal com ciclo de cobrança\n• Ao vivo no Instagram ativo",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 5.446,47",
+   "desde": "2026-12-14",
+   "ativoId": "p-pp5-4k"
+  },
   {
    "code": "RAYANEGM",
    "preco": 2300.0,
@@ -420,10 +454,6 @@
   }
  ],
  "vendidas": [
-  {
-   "code": "PP5.4K",
-   "data": "2026-12-11"
-  },
   {
    "code": "TOP",
    "data": "2026-12-16"
