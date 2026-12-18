@@ -10,7 +10,8 @@
    "usd": false,
    "verif": false,
    "gastos": "R$ 25.237,98",
-   "desde": "2026-12-18"
+   "desde": "2026-12-18",
+   "ativoId": "1w4wxuzfq01lzohvunal"
   },
   {
    "code": "EMPRESA",
@@ -21,7 +22,8 @@
    "usd": false,
    "verif": false,
    "gastos": "R$ 10.729,00",
-   "desde": "2026-12-18"
+   "desde": "2026-12-18",
+   "ativoId": "tawg6e937fgpaovt3p29"
   },
   {
    "code": "PP5.4K",
