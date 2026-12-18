@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-18T15:05:00-03:00",
+ "atualizado": "2026-12-18T15:35:00-03:00",
  "disponiveis": [
+  {
+   "code": "GLOBO2",
+   "preco": 3900.0,
+   "texto": "💰 Gastos Totais: US$ 4.366,62 (R$ 24.208,16)\n🧧 Ano de criação: 13/05/2025\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo: R$ 787,20\n🛜 TIER 2\n\n✅ CA 01\nGastos: US$ 4.366,62 = R$ 22.706,42\nCiclo: US$ 136,00 = R$ 707,20\nLimite da Extensão: US$ 2.965,31 = R$ 15.419,61\n\n✅ CA 02\nGastos: R$ 1.501,32\nCiclo: R$ 80,00\nLimite da Extensão: R$ 2.878,44\nDívida: R$ 84,59\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: US$ 350,00 = R$ 1.820,00\n[Altera Moeda e fuso]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Parou de rodar 11/10/26\n• Limite da Extensão acima de R$ 15K\n• 8 CAs Disponíveis para Criação",
+   "tier": "2",
+   "jg": false,
+   "usd": true,
+   "verif": false,
+   "gastos": "R$ 24.208,16",
+   "desde": "2026-12-18",
+   "gringa": true
+  },
   {
    "code": "CREATO",
    "preco": 2800.0,
