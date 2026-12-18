@@ -11,7 +11,8 @@
    "verif": false,
    "gastos": "R$ 24.208,16",
    "desde": "2026-12-18",
-   "gringa": true
+   "gringa": true,
+   "ativoId": "a-globo2"
   },
   {
    "code": "CREATO",
