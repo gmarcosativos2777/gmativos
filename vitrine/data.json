@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-20T05:15:00-03:00",
+ "atualizado": "2026-12-20T05:12:00-03:00",
  "disponiveis": [
+  {
+   "code": "ALLEZMA",
+   "preco": 2490.0,
+   "texto": "💰 Gastos Totais: R$ 763,87\n🧧 Ano de criação: 2018\n⭐️ 10 Contas de Anúncios\n✅ BM Verificada\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 763,87 (pré-paga)\nLimite da Extensão: R$ 1.423,90\n💰 Saldo disponível: R$ 1.251,00\n\n✅ CA 02\nSem Gasto\n[Já criada - altera moeda]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada, criada em 2018\n• R$ 1.251,00 de saldo disponível na CA 01\n• 1 CA adicional já criada e sem uso\n• 8 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 763,87",
+   "desde": "2026-12-20",
+   "ativoId": "a-allez-invest-saldo"
+  },
   {
    "code": "TRUESHINE",
    "preco": 890.0,
