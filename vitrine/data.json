@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:35:00-03:00",
+ "atualizado": "2026-12-20T01:50:00-03:00",
  "disponiveis": [
   {
    "code": "GLOBO2",
@@ -25,18 +25,6 @@
    "gastos": "R$ 25.237,98",
    "desde": "2026-12-18",
    "ativoId": "1w4wxuzfq01lzohvunal"
-  },
-  {
-   "code": "EMPRESA",
-   "preco": 1500.0,
-   "texto": "💰 Gastos Totais: R$ 10.729,00\n🧧 Ano de criação: 2020\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 150,00\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 10.729,00\nCiclo: R$ 150,00\nLimite da Extensão: R$ 1.446,53\nSem Dívidas\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2020\n• Histórico de mais de R$ 10,7K em gastos\n• CA principal sem dívidas\n• 4 CAs disponíveis para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 10.729,00",
-   "desde": "2026-12-18",
-   "ativoId": "tawg6e937fgpaovt3p29"
   },
   {
    "code": "PP5.4K",
@@ -470,6 +458,10 @@
  ],
  "vendidas": [
   {
+   "code": "EMPRESA",
+   "data": "2026-12-20"
+  },
+  {
    "code": "TOP",
    "data": "2026-12-16"
   },
@@ -496,66 +488,6 @@
   {
    "code": "4RROMA",
    "data": "2026-12-14"
-  },
-  {
-   "code": "PORTOIMO",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "36KRAFAE",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "INFRO",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "WJBRASILOFIJG",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "JOLIANJG",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "REGGAE",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "JYANBAR",
-   "data": "2026-12-12"
-  },
-  {
-   "code": "ANOO13",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "4GMPRINCI",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "CCE",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "NOSSOWE8",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "SAMBA",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "CAMINHO",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "VLZ",
-   "data": "2026-12-11"
-  },
-  {
-   "code": "JKUSD/BRL",
-   "data": "2026-12-11"
   }
  ],
  "cambio": {
