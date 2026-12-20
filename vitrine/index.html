@@ -444,10 +444,10 @@ document.querySelectorAll('#idiMenu button').forEach(b=>b.onclick=e=>{e.stopProp
 aplicaLang();
 // luzes
 $('.lights').innerHTML=Array.from({length:Math.max(14,Math.floor(innerWidth/34))},()=>'<i></i>').join('');
-function passa(i){const p=i.preco||0;
+function passa(i){const p=i.preco||0;if(window.ACC&&!(p&&p<1000))return false;
   
   if(filtro==='gringa')return isGr(i);if(filtro==='brl')return !isGr(i);if(filtro==='t3')return i.tier==='3';if(filtro==='ver')return i.verif;
-  if(filtro==='ate1500')return p&&p<=1500;if(filtro==='1500a3000')return p>1500&&p<=3000;if(filtro==='mais3000')return p>3000;if(filtro==='acess')return p<1000;return true}
+  if(filtro==='ate1500')return p&&p<=1500;if(filtro==='1500a3000')return p>1500&&p<=3000;if(filtro==='mais3000')return p>3000;return true}
 T.pt.maisCA=n=>`+ ver mais ${n} ${n>1?'contas':'conta'} de anúncio`;T.en.maisCA=n=>`+ see ${n} more ad account${n>1?'s':''}`;T.es.maisCA=n=>`+ ver ${n} ${n>1?'cuentas':'cuenta'} más`;
 T.pt.guiaChip=T.en.guiaChip=T.es.guiaChip='';T.pt.guiaChip='📘 Guia de BMs';T.en.guiaChip='📘 BM guide';T.es.guiaChip='📘 Guía de BMs';T.pt.guiaBM='Guia de BMs';T.en.guiaBM='BM guide';T.es.guiaBM='Guía de BMs';if(matchMedia('(max-width:400px)').matches){T.pt.guiaBM='Guia';T.en.guiaBM='Guide';T.es.guiaBM='Guía';T.pt.termos='Termos';T.en.termos='Terms';T.es.termos='Términos'}
 T.pt.menosCA='− mostrar menos';T.en.menosCA='− show less';T.es.menosCA='− mostrar menos';
@@ -482,7 +482,9 @@ function render(){
   
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{aba=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));render()});
-document.querySelectorAll('.chip[data-f]').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;document.querySelectorAll('.chip[data-f]').forEach(x=>x.classList.toggle('on',x===b));render()});
+window.ACC=false;document.querySelectorAll('.chip[data-f]').forEach(b=>b.onclick=()=>{const f=b.dataset.f;
+ if(f==='acess'){ACC=!ACC;b.classList.toggle('on',ACC);if(ACC&&filtro==='todas'){}render();return}
+ if(f==='todas')ACC=false;filtro=f;document.querySelectorAll('.chip[data-f]').forEach(x=>{if(x.dataset.f==='acess')x.classList.toggle('on',ACC);else x.classList.toggle('on',x===b)});render()});
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;aplicaLang();
   try{const a=new Date(d.atualizado);$('#atuTop').textContent=a.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' · '+a.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(_){}
   render()}).catch(()=>{$('#grid').innerHTML=`<div class="empty">${t('erro')}</div>`});
