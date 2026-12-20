@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-20T05:12:00-03:00",
+ "atualizado": "2026-12-20T05:16:00-03:00",
  "disponiveis": [
+  {
+   "code": "MAMOS",
+   "preco": 990.0,
+   "texto": "💰 Gastos Totais: R$ 27.441,00\n🧧 Ano de criação: 2023\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 427,00\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 20.228,00 (pré-paga)\nLimite da Extensão: R$ 1.412,00\nLimite Diário Meta: R$ 1.412,00\n\n✅ CA 02\nGastos: R$ 7.173,00\nCiclo: R$ 402,00\nLimite da Extensão: R$ 1.412,00\nLimite Diário Meta: R$ 1.412,00\nDívida: R$ 404,00\n\n✅ CA 03\nGastos: R$ 40,00\nCiclo: R$ 14,00\nLimite da Extensão: R$ 1.856,00\nLimite Diário Meta: R$ 1.856,00\n\n✅ CA 04\nGastos: Não informado\nCiclo: R$ 11,00\nLimite da Extensão: R$ 1.400,00\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Mais de R$ 27K em gastos acumulados\n• Estrutura híbrida — CARD e PRÉ-PAGA\n• 1 CA desabilitada",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 27.441,00",
+   "desde": "2026-12-20"
+  },
   {
    "code": "ALLEZMA",
    "preco": 2490.0,
