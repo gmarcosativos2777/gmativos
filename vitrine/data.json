@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-20T05:16:00-03:00",
+ "atualizado": "2026-12-23T01:40:00-03:00",
  "disponiveis": [
+  {
+   "code": "Z10API",
+   "preco": 2200.0,
+   "texto": "💰 Gastos Totais: R$ 7.700,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 400,00\n✅ BM Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n📲 API WHATSAPP 2K\n\n✅ CA 01\nGastos: R$ 4.700,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 3.000,00 PRÉ-PAGA\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada\n• API WHATSAPP com 2K disparos liberados\n• 3 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 7.700,00",
+   "desde": "2026-12-12",
+   "ativoId": "1dujdfaibjxbbm52v4ff"
+  },
   {
    "code": "MAMOS",
    "preco": 990.0,
@@ -567,10 +579,6 @@
   },
   {
    "code": "ORLANDO",
-   "data": "2026-12-14"
-  },
-  {
-   "code": "Z10API",
    "data": "2026-12-14"
   },
   {
