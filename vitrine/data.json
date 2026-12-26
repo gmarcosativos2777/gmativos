@@ -10,7 +10,8 @@
    "usd": false,
    "verif": true,
    "gastos": "R$ 118.613,31",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-victorm"
   },
   {
    "code": "BB1.8K",
@@ -21,7 +22,8 @@
    "usd": false,
    "verif": true,
    "gastos": "R$ 1.800,00",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-bb1-8k"
   },
   {
    "code": "B8i06",
@@ -33,7 +35,8 @@
    "verif": false,
    "gastos": "R$ 184.583,49",
    "desde": "2026-12-26",
-   "gringa": true
+   "gringa": true,
+   "ativoId": "a-b8i06"
   },
   {
    "code": "BRSOLDAS",
@@ -44,7 +47,8 @@
    "usd": false,
    "verif": true,
    "gastos": "R$ 102.665,81",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-brsoldas"
   },
   {
    "code": "JGSISTEMAS",
@@ -55,7 +59,8 @@
    "usd": false,
    "verif": true,
    "gastos": "R$ 18.558,15",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-jgsistemas"
   },
   {
    "code": "LEKO",
@@ -66,7 +71,8 @@
    "usd": false,
    "verif": false,
    "gastos": "R$ 306.803,68",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-leko"
   },
   {
    "code": "ORBE",
@@ -77,7 +83,8 @@
    "usd": false,
    "verif": false,
    "gastos": "R$ 53.705,82",
-   "desde": "2026-12-26"
+   "desde": "2026-12-26",
+   "ativoId": "a-orbe"
   },
   {
    "code": "Z10API",
