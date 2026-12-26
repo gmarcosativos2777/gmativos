@@ -1,6 +1,40 @@
 {
- "atualizado": "2026-12-26T13:45:00-03:00",
+ "atualizado": "2026-12-26T13:50:00-03:00",
  "disponiveis": [
+  {
+   "code": "VICTORM",
+   "preco": 7800.0,
+   "texto": "💰 Gastos Totais: R$ 118.613,31\n🧧 Ano de criação: 2018\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 6.186,00\n✅ BM Verificada\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 113.776,00\nCiclo: R$ 5.387,00\nLimite da Extensão: NO LIMIT\n\n✅ CA 02\nGastos: R$ 3.163,77\nCiclo: R$ 553,00\nLimite da Extensão: NO LIMIT\n\n✅ CA 03\nGastos: R$ 1.673,54\nCiclo: R$ 246,00\nLimite da Extensão: NO LIMIT\nSem Dívidas\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada, criada em 2018\n• Histórico superior a R$ 118K em gastos acumulados\n• CA principal com ciclo elevado de R$ 5.387,00\n• 3 CAs com histórico de gastos e NO LIMIT\n• 2 CAs disponíveis para criação",
+   "tier": "3",
+   "jg": false,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 118.613,31",
+   "desde": "2026-12-26"
+  },
+  {
+   "code": "BB1.8K",
+   "preco": 2500.0,
+   "texto": "💰 Gastos Totais: R$ 1.800,00\n🧧 Ano de criação: 2024\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo Total: R$ 669,00\n✅ BM Verificada\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 1.000,00\nCiclo: R$ 141,00\nLimite Diário Meta: R$ 704,00\n[Sobe com o limite da extensão]\n\n✅ CA 02\nGastos: R$ 800,00\nCiclo: R$ 528,00\nLimite Diário Meta: R$ 1.312,00\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM com verificação empresarial\n• 2 CAs com histórico de gastos\n• 8 CAs disponíveis para criação",
+   "tier": "2",
+   "jg": false,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 1.800,00",
+   "desde": "2026-12-26"
+  },
+  {
+   "code": "B8i06",
+   "preco": 6500.0,
+   "texto": "💰 Gastos Totais: R$ 184.583,49\n🧧 Ano de criação: 2025\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 969,83\n🛜 TIER 2\n\n✅ CA 01 — USD 🇺🇸\nGastos: US$ 31.740,51 (R$ 181.701,72)\nCiclo: US$ 161,00 (R$ 921,66)\nLimite da Extensão: US$ 1.946,30 (R$ 11.141,79)\nLimite Diário Meta: US$ 1.946,30 (R$ 11.141,79)\nDívida: US$ 129,62 (R$ 742,02)\nFuso: America/New_York\n\n✅ CA 02 — USD 🇺🇸\nGastos: US$ 317,39 (R$ 1.816,93)\nCiclo: US$ 3,00 (R$ 17,17)\nLimite da Extensão: US$ 474,41 (R$ 2.715,81)\nLimite Diário Meta: US$ 474,41 (R$ 2.715,81)\nFuso: EST (GMT-5)\n\n✅ CA 03\nGastos: R$ 1.063,68\nCiclo: R$ 21,00\nLimite da Extensão: R$ 1.426,13\nDívida: R$ 22,94\n\n✅ CA 04\nGastos: R$ 1,16\nCiclo: R$ 10,00\nLimite da Extensão: R$ 2.412,03\nLimite Diário Meta: R$ 2.412,03\nDívida: R$ 1,16\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Histórico superior a R$ 184K em gastos acumulados\n• CA principal com limite superior a R$ 11K\n• Estrutura internacional em USD e BRL\n• 4 CAs com histórico de gastos",
+   "tier": "2",
+   "jg": false,
+   "usd": true,
+   "verif": false,
+   "gastos": "R$ 184.583,49",
+   "desde": "2026-12-26",
+   "gringa": true
+  },
   {
    "code": "BRSOLDAS",
    "preco": 4600.0,
