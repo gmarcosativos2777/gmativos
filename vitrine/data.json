@@ -1,6 +1,50 @@
 {
- "atualizado": "2026-12-23T01:40:00-03:00",
+ "atualizado": "2026-12-26T13:45:00-03:00",
  "disponiveis": [
+  {
+   "code": "BRSOLDAS",
+   "preco": 4600.0,
+   "texto": "💰 Gastos Totais: + R$ 102.665,81\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.100,00\n✅ BM Verificada\n🛜 TIER 3\n📲 API WHATSAPP 2K\n\n✅ CA 01\nGastos: R$ 71.514,00\nCiclo: R$ 1.000,00\nLimite da Extensão: NO LIMIT\n\n✅ CA 02\nGastos: + R$ 31.151,81\nCiclo: R$ 100,00\nLimite da Extensão: NO LIMIT\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada, criada em 2021\n• Histórico superior a R$ 102K em gastos acumulados\n• Estrutura TIER 3 — NO LIMIT + API 2K\n• 3 CAs disponíveis para criação",
+   "tier": "3",
+   "jg": false,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 102.665,81",
+   "desde": "2026-12-26"
+  },
+  {
+   "code": "JGSISTEMAS",
+   "preco": 2600.0,
+   "texto": "💰 Gastos Totais: R$ 18.558,15\n🧧 Ano de criação: 2026\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 594,00\n✅ BM Verificada\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 15.114,31 (pré-paga)\nLimite da Extensão: R$ 1.429,11\n💰 Saldo disponível: R$ 377,90\n\n✅ CA 02\nGastos: R$ 3.443,84\nCiclo: R$ 302,00\nLimite da Extensão: R$ 1.429,11\n💰 Saldo disponível: R$ 377,90\n\n✅ CA 03\nNão tem registro\nCiclo: R$ 292,00\nLimite da Extensão: R$ 2.924,97\nLimite Diário Meta: R$ 2.924,97\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM com verificação empresarial\n• R$ 755,80 de saldo disponível nas CAs\n• Ao vivo do Insta ON",
+   "tier": "2",
+   "jg": true,
+   "usd": false,
+   "verif": true,
+   "gastos": "R$ 18.558,15",
+   "desde": "2026-12-26"
+  },
+  {
+   "code": "LEKO",
+   "preco": 2500.0,
+   "texto": "💰 Gastos Totais: R$ 306.803,68\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 159.578,84 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 02\nGastos: R$ 75.703,29 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 03\nGastos: R$ 21.000,51 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 04\nGastos: R$ 18.650,50 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• Histórico de utilização no segmento de eventos\n• 1 CA desabilitada por política de integridade, com R$ 31.870,54 em gastos, NO LIMIT e dívida de R$ 1,05",
+   "tier": "3",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 306.803,68",
+   "desde": "2026-12-26"
+  },
+  {
+   "code": "ORBE",
+   "preco": 3800.0,
+   "texto": "💰 Gastos Totais: R$ 53.705,82\n🧧 Ano de criação: 2022\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 2.400,00\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 53.705,82\nCiclo: R$ 2.400,00\nLimite da Extensão: NO LIMIT\nSem Dívidas\n\n✅ CA 02\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2022\n• Histórico superior a R$ 53K em gastos acumulados\n• CA principal com ciclo elevado e sem dívidas\n• 4 CAs disponíveis para criação",
+   "tier": "3",
+   "jg": false,
+   "usd": false,
+   "verif": false,
+   "gastos": "R$ 53.705,82",
+   "desde": "2026-12-26"
+  },
   {
    "code": "Z10API",
    "preco": 2200.0,
@@ -209,18 +253,6 @@
    "desde": "2026-12-15",
    "ativoId": "zqn0w2soqvwb12e7gmju",
    "gringa": true
-  },
-  {
-   "code": "CAPITÃO",
-   "preco": 790.0,
-   "texto": "💰 Gastos Totais: R$ 0,00\n🧧 Ano de criação: 26/01/2021\n⭐️ 5 Contas de Anúncios\n🛜 TIER 2\n\n✅ CA 01\nSem Gasto\n[Disponível para criação]\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• 5 CAs disponíveis para criação\n• Nenhuma conta de anúncios criada anteriormente\n• Estrutura sem histórico de gastos informado",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 0,00",
-   "desde": "2026-12-15",
-   "ativoId": "lsi9d237ui8jby2q5i5r"
   },
   {
    "code": "PFO008",
@@ -558,32 +590,12 @@
  ],
  "vendidas": [
   {
+   "code": "CAPITÃO",
+   "data": "2026-12-23"
+  },
+  {
    "code": "EMPRESA",
    "data": "2026-12-20"
-  },
-  {
-   "code": "TOP",
-   "data": "2026-12-16"
-  },
-  {
-   "code": "22k",
-   "data": "2026-12-16"
-  },
-  {
-   "code": "SOLLAR TECH",
-   "data": "2026-12-15"
-  },
-  {
-   "code": "MONTRIBELL",
-   "data": "2026-12-15"
-  },
-  {
-   "code": "ORLANDO",
-   "data": "2026-12-14"
-  },
-  {
-   "code": "4RROMA",
-   "data": "2026-12-14"
   }
  ],
  "cambio": {
