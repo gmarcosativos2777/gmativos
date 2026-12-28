@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T13:50:00-03:00",
+ "atualizado": "2026-12-28T20:00:00-03:00",
  "disponiveis": [
   {
    "code": "VICTORM",
@@ -63,18 +63,6 @@
    "ativoId": "a-jgsistemas"
   },
   {
-   "code": "LEKO",
-   "preco": 2500.0,
-   "texto": "💰 Gastos Totais: R$ 306.803,68\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 159.578,84 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 02\nGastos: R$ 75.703,29 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 03\nGastos: R$ 21.000,51 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n✅ CA 04\nGastos: R$ 18.650,50 (pré-paga)\nLimite da Extensão: NO LIMIT\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2021\n• Histórico de utilização no segmento de eventos\n• 1 CA desabilitada por política de integridade, com R$ 31.870,54 em gastos, NO LIMIT e dívida de R$ 1,05",
-   "tier": "3",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "R$ 306.803,68",
-   "desde": "2026-12-26",
-   "ativoId": "a-leko"
-  },
-  {
    "code": "ORBE",
    "preco": 3800.0,
    "texto": "💰 Gastos Totais: R$ 53.705,82\n🧧 Ano de criação: 2022\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 2.400,00\n🛜 TIER 3\n\n✅ CA 01\nGastos: R$ 53.705,82\nCiclo: R$ 2.400,00\nLimite da Extensão: NO LIMIT\nSem Dívidas\n\n✅ CA 02\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: NO LIMIT\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2022\n• Histórico superior a R$ 53K em gastos acumulados\n• CA principal com ciclo elevado e sem dívidas\n• 4 CAs disponíveis para criação",
@@ -85,18 +73,6 @@
    "gastos": "R$ 53.705,82",
    "desde": "2026-12-26",
    "ativoId": "a-orbe"
-  },
-  {
-   "code": "Z10API",
-   "preco": 2200.0,
-   "texto": "💰 Gastos Totais: R$ 7.700,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 400,00\n✅ BM Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n📲 API WHATSAPP 2K\n\n✅ CA 01\nGastos: R$ 4.700,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 3.000,00 PRÉ-PAGA\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada\n• API WHATSAPP com 2K disparos liberados\n• 3 CAs disponíveis para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 7.700,00",
-   "desde": "2026-12-12",
-   "ativoId": "1dujdfaibjxbbm52v4ff"
   },
   {
    "code": "MAMOS",
@@ -631,12 +607,16 @@
  ],
  "vendidas": [
   {
-   "code": "CAPITÃO",
-   "data": "2026-12-23"
+   "code": "LEKO",
+   "data": "2026-12-28"
   },
   {
-   "code": "EMPRESA",
-   "data": "2026-12-20"
+   "code": "Z10API",
+   "data": "2026-12-28"
+  },
+  {
+   "code": "CAPITÃO",
+   "data": "2026-12-23"
   }
  ],
  "cambio": {
