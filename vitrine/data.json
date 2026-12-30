@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:00:00-03:00",
+ "atualizado": "2026-12-30T02:20:00-03:00",
  "disponiveis": [
   {
    "code": "VICTORM",
@@ -425,18 +425,6 @@
    "ativoId": "c-gerenildojg"
   },
   {
-   "code": "GM4INSIG",
-   "preco": 2900.0,
-   "texto": "💰 Gastos Totais: € 3.691,90 R$ 23.880,19\n🧧 Ano de criação: 27/02/2025\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: € 44,00 R$ 284,61\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01 — EUR\nGastos: € 3.691,90 R$ 23.880,19\nCiclo: € 44,00 R$ 284,61\nLimite da Extensão: € 228,76 R$ 1.479,70\nFuso: Europe/Dublin\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM criada em fevereiro de 2025\n• CA em EURO com mais de R$ 23,8K em gastos\n• CA principal sem saldo devedor informado\n• Estrutura TIER 2 com 5 posições de CAs",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "€ 3.691,90 R$ 23.880,19",
-   "desde": "2026-12-02",
-   "ativoId": "fm0kc8bunnsh81046p12"
-  },
-  {
    "code": "HELPPIZZA",
    "preco": 4500.0,
    "texto": "💰 Gastos Totais: R$ 123.101,19\n🧧 Ano de criação: 10/03/2025\n⭐️ 10 Contas de Anúncios\n♻️ Ciclo Total: R$ 1.200,00\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 121.585,78\nCiclo: R$ 20,99 (sobe ao gastar)\nLimite da Extensão: R$ 2.872,75\nLimite Diário Meta: R$ 2.872,75\n\n✅ CA 02\nGastos: R$ 1.515,41 PRÉ-PAGA\nLimite da Extensão: R$ 1.703,71\nLimite Diário Meta: R$ 1.703,71\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n✅ CA 06\nSem Gasto\n[Disponível para criação]\n\n✅ CA 07\nSem Gasto\n[Disponível para criação]\n\n✅ CA 08\nSem Gasto\n[Disponível para criação]\n\n✅ CA 09\nSem Gasto\n[Disponível para criação]\n\n✅ CA 10\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Mais de R$ 123K em gastos acumulados\n• Limite Diário Meta somado de R$ 4.576,46\n• Parou de rodar 08/10\n• CA principal com ciclo de R$ 1.200,00\n• 8 CAs disponíveis para criação",
@@ -606,6 +594,10 @@
   }
  ],
  "vendidas": [
+  {
+   "code": "GM4INSIG",
+   "data": "2026-12-29"
+  },
   {
    "code": "LEKO",
    "data": "2026-12-28"
