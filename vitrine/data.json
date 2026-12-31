@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T02:00:00-03:00",
+ "atualizado": "2026-12-31T02:04:00-03:00",
  "disponiveis": [
   {
    "code": "Z10API",
@@ -330,7 +330,7 @@
   },
   {
    "code": "4RESERVA",
-   "preco": 4200.0,
+   "preco": 2900.0,
    "texto": "💰 Gastos Totais: R$ 93.546,83\n🧧 Ano de criação: 2019\n⭐️ 5 Contas de Anúncios\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 79.977,75 PRÉ-PAGA\nLimite da Extensão: R$ 1.576,66\nLimite Diário Meta: R$ 1.576,66\n\n✅ CA 02\nGastos: R$ 13.000,00 PRÉ-PAGA\nLimite da Extensão: R$ 1.545,46\nLimite Diário Meta: R$ 1.545,46\n\n✅ CA 03\nGastos: R$ 569,08 PRÉ-PAGA\nLimite da Extensão: R$ 1.493,55\n\n✅ CA 04\nSem Gasto\nLimite da Extensão: R$ 1.493,55\n[Já criada - altera moeda]\n\n✅ CA 05\nSem Gasto\nLimite da Extensão: R$ 1.493,55\n[Já criada - altera moeda]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em 2019\n• Mais de R$ 93K em gastos acumulados\n• 2 CAs disponíveis para alteração de moeda",
    "tier": "2",
    "jg": false,
