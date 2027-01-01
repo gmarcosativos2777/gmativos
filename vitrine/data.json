@@ -1,18 +1,6 @@
 {
- "atualizado": "2026-12-31T02:05:00-03:00",
+ "atualizado": "2027-01-01T17:25:00-03:00",
  "disponiveis": [
-  {
-   "code": "Z10API",
-   "preco": 2200.0,
-   "texto": "💰 Gastos Totais: R$ 7.700,00\n🧧 Ano de criação: 2021\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: R$ 400,00\n✅ BM Verificada\n🏌️ Rodou Nicho White\n🛜 TIER 2\n📲 API WHATSAPP 2K\n\n✅ CA 01\nGastos: R$ 4.700,00\nCiclo: R$ 400,00\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 02\nGastos: R$ 3.000,00 PRÉ-PAGA\nLimite da Extensão: R$ 1.400,00\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga e verificada\n• API WHATSAPP com 2K disparos liberados\n• 3 CAs disponíveis para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": true,
-   "gastos": "R$ 7.700,00",
-   "desde": "2026-12-12",
-   "ativoId": "1dujdfaibjxbbm52v4ff"
-  },
   {
    "code": "BB1.8K",
    "preco": 2500.0,
@@ -377,18 +365,6 @@
    "ativoId": "a-bba848"
   },
   {
-   "code": "DEUCHIFRE",
-   "preco": 2500.0,
-   "texto": "💰 Gastos Totais: € 1.248,27 (R$ 8.074,21)\n🧧 Ano de criação: 24/07/2025\n⭐️ 5 Contas de Anúncios\n♻️ Ciclo Total: € 30,00 (R$ 194,05)\n🌎 Moeda: EUR\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01 — EUR 🇪🇺\nGastos: € 1.248,27 (R$ 8.074,21)\nCiclo: € 30,00 (R$ 194,05)\nLimite da Extensão: € 230,20 (R$ 1.489,01)\nFuso: Europe/Lisbon\nDívida: € 3,05 (R$ 19,73)\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• Estrutura em EURO\n• Mais de R$ 8K em gastos acumulados\n• CA principal com ciclo de cobrança\n• 4 CAs disponíveis para criação",
-   "tier": "2",
-   "jg": false,
-   "usd": false,
-   "verif": false,
-   "gastos": "€ 1.248,27 (R$ 8.074,21)",
-   "desde": "2026-12-10",
-   "ativoId": "okw7gjj8bdp0n294c3ov"
-  },
-  {
    "code": "DIVINA",
    "preco": 1800.0,
    "texto": "💰 Gastos Totais: R$ 29.571,05\n🧧 Ano de criação: 17/10/2022\n⭐️ 5 Contas de Anúncios\n🏌️ Rodou Nicho White\n🛜 TIER 2\n\n✅ CA 01\nGastos: R$ 30.357,73 PRÉ-PAGA\nLimite da Extensão: R$ 1.402,86\nLimite Meta Diário: R$ 348,41\n💰 Saldo: R$ 105,48\n\n✅ CA 02\nSem Gasto\n[Disponível para criação]\n\n✅ CA 03\nSem Gasto\n[Disponível para criação]\n\n✅ CA 04\nSem Gasto\n[Disponível para criação]\n\n✅ CA 05\nSem Gasto\n[Disponível para criação]\n\n🐍 INFORMAÇÕES RELEVANTES\n\n• BM antiga, criada em outubro de 2022\n• Mais de R$ 29,5K em gastos acumulados\n• Parou de rodar 28/11",
@@ -606,6 +582,10 @@
   }
  ],
  "vendidas": [
+  {
+   "code": "Z10API",
+   "data": "2027-01-01"
+  },
   {
    "code": "GM4INSIG",
    "data": "2026-12-29"
